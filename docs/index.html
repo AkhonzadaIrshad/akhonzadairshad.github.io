@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irshad Ahmed — Enterprise Solution Architect</title>
+<meta name="description" content="Irshad Ahmed — Enterprise Solution Architect with 10+ years designing .NET, Azure and microservice platforms for healthcare RCM, fintech payments, mobility and SaaS. Based in Riyadh.">
+<meta name="author" content="Irshad Ahmed">
+<meta name="theme-color" content="#07090d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Irshad Ahmed — Enterprise Solution Architect">
+<meta property="og:description" content="I design the systems behind healthcare claims, digital payments and multi-service platforms. .NET · Azure · Microservices · Integration · AI.">
+<meta property="og:url" content="https://akhonzadairshad.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307090d'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' font-style='italic' fill='%23e8c27a'%3EIA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Irshad Ahmed",
+  "jobTitle": "Enterprise Solution Architect",
+  "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
+  "alumniOf": "University of Sargodha",
+  "knowsAbout": [".NET", "Microsoft Azure", "Microservices", "Enterprise Integration", "Healthcare RCM", "NPHIES", "Payment Gateways", "Azure AI Foundry"],
+  "url": "https://akhonzadairshad.github.io/",
+  "sameAs": ["https://github.com/AkhonzadaIrshad", "https://linkedin.com/in/akhonzadairshad", "https://stackoverflow.com/users/6057787/irshad-ahmed-akhonzada"]
+}
+</script>
+<style>
+:root{
+  --bg:#07090d;
+  --bg-2:#0c1017;
+  --panel:#0f141d;
+  --line:rgba(232,226,212,.09);
+  --line-2:rgba(232,226,212,.16);
+  --text:#ece7dc;
+  --muted:#9a9a93;
+  --dim:#6b6d6c;
+  --gold:#e8c27a;
+  --gold-2:#c99a4b;
+  --teal:#6fd3c1;
+  --serif:"Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --sans:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --max:1180px;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:400;
+  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+::selection{background:var(--gold);color:#111}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+
+/* blueprint grid backdrop */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 85%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 85%);
+  opacity:.55;
+}
+body::after{
+  content:"";position:fixed;z-index:-1;pointer-events:none;
+  width:900px;height:900px;left:50%;top:-520px;transform:translateX(-50%);
+  background:radial-gradient(circle, rgba(232,194,122,.13), transparent 62%);
+}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold)}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--gold)}
+
+/* nav */
+header.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  transition:background .3s, border-color .3s, backdrop-filter .3s;
+  border-bottom:1px solid transparent;
+}
+header.nav.scrolled{background:rgba(7,9,13,.72);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.35rem;letter-spacing:.01em}
+.brand .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  border:1px solid var(--line-2);font-style:italic;color:var(--gold);font-size:1.05rem;
+  background:linear-gradient(145deg,#141a24,#0a0d12);
+}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{
+  font-size:.86rem;color:var(--muted);padding:8px 14px;border-radius:999px;transition:color .2s, background .2s;
+}
+.nav-links a:hover,.nav-links a.active{color:var(--text);background:rgba(255,255,255,.05)}
+.nav-links a.cta{color:#111;background:var(--gold);font-weight:500;margin-left:8px}
+.nav-links a.cta:hover{background:#f2d299}
+.menu-btn{display:none;background:none;border:1px solid var(--line-2);color:var(--text);border-radius:10px;width:40px;height:40px;cursor:pointer}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.status{
+  display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 12px;border-radius:999px;
+  border:1px solid var(--line-2);background:rgba(255,255,255,.02);color:var(--muted);font-size:.82rem;margin-bottom:30px
+}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 rgba(111,211,193,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(111,211,193,.55)}70%{box-shadow:0 0 0 10px rgba(111,211,193,0)}100%{box-shadow:0 0 0 0 rgba(111,211,193,0)}}
+h1{
+  font-family:var(--serif);font-weight:400;font-size:clamp(3rem,7.2vw,6.1rem);
+  line-height:.98;letter-spacing:-.02em;
+}
+h1 em{font-style:italic;color:var(--gold)}
+.hero p.lead{margin-top:28px;font-size:1.13rem;color:var(--muted);max-width:560px;font-weight:300}
+.hero p.lead strong{color:var(--text);font-weight:500}
+.rotator{display:inline-block;color:var(--text);border-bottom:1px solid var(--gold-2);min-width:1ch}
+.rotator::after{content:"";display:inline-block;width:2px;height:1em;background:var(--gold);margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-size:.93rem;font-weight:500;
+  transition:transform .2s, background .2s, border-color .2s, color .2s;
+}
+.btn-primary{background:var(--gold);color:#121212}
+.btn-primary:hover{background:#f2d299;transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--text)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.btn svg{width:16px;height:16px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:26px;margin-top:48px;color:var(--dim)}
+.hero-meta span{display:flex;align-items:center;gap:8px}
+.hero-meta svg{width:15px;height:15px;color:var(--gold-2)}
+
+/* architecture diagram */
+.diagram{
+  position:relative;border:1px solid var(--line-2);border-radius:24px;padding:22px;
+  background:linear-gradient(160deg, rgba(20,26,36,.85), rgba(9,12,17,.85));
+  box-shadow:0 40px 120px -40px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.04);
+}
+.diagram-head{display:flex;justify-content:space-between;align-items:center;color:var(--dim);margin-bottom:14px}
+.diagram-head .dots{display:flex;gap:6px}
+.diagram-head .dots i{width:9px;height:9px;border-radius:50%;background:#262c36;display:block}
+.diagram svg{width:100%;height:auto;overflow:visible}
+.node rect{fill:#121822;stroke:rgba(232,226,212,.18);stroke-width:1}
+.node text{fill:#d9d4c8;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em}
+.node text.sub{fill:#777a78;font-size:8.5px}
+.node.core rect{stroke:var(--gold);fill:#1a1710}
+.node.core text{fill:var(--gold)}
+.node.ai rect{stroke:var(--teal);fill:#0e1a19}
+.node.ai text{fill:var(--teal)}
+.wire{fill:none;stroke:rgba(232,226,212,.14);stroke-width:1.2}
+.flow{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:4 160;stroke-linecap:round;animation:flow 3.6s linear infinite}
+.flow.t{stroke:var(--teal)}
+.flow.d2{animation-delay:-1.2s}.flow.d3{animation-delay:-2.4s}.flow.d4{animation-delay:-.6s}.flow.d5{animation-delay:-1.8s}
+@keyframes flow{from{stroke-dashoffset:164}to{stroke-dashoffset:0}}
+.diagram-foot{display:flex;justify-content:space-between;color:var(--dim);margin-top:12px;gap:10px;flex-wrap:wrap}
+.diagram-foot b{color:var(--teal);font-weight:500}
+
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:var(--dim);display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll-hint i{width:1px;height:42px;background:linear-gradient(var(--gold),transparent);display:block;animation:drop 2.2s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:22px 0;background:rgba(255,255,255,.012)}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:scroll 46s linear infinite}
+.marquee span{font-family:var(--serif);font-size:1.6rem;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:56px}
+.marquee span::after{content:"✦";font-size:.8rem;color:var(--gold-2)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:130px 0;position:relative}
+.sec-head{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:end;margin-bottom:64px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,4.6vw,3.7rem);line-height:1.04;letter-spacing:-.015em;margin-top:18px}
+h2 em{font-style:italic;color:var(--gold)}
+.sec-head p{color:var(--muted);font-size:1.05rem;font-weight:300;max-width:560px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.stat{padding:34px 30px;border-right:1px solid var(--line);background:rgba(255,255,255,.012)}
+.stat:last-child{border-right:0}
+.stat .num{font-family:var(--serif);font-size:3.6rem;line-height:1;color:var(--text)}
+.stat .num sup{font-size:1.6rem;color:var(--gold);vertical-align:top;margin-left:2px}
+.stat .lbl{color:var(--muted);font-size:.9rem;margin-top:12px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;margin-top:80px}
+.about-text p{font-size:1.18rem;color:var(--muted);font-weight:300;margin-bottom:22px}
+.about-text p:first-child{font-family:var(--serif);font-size:1.9rem;line-height:1.3;color:var(--text)}
+.about-text p:first-child em{color:var(--gold)}
+.principles{display:flex;flex-direction:column;gap:14px}
+.principle{border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:auto 1fr;gap:16px;background:var(--panel);transition:border-color .3s, transform .3s}
+.principle:hover{border-color:rgba(232,194,122,.4);transform:translateX(4px)}
+.principle .n{font-family:var(--mono);color:var(--gold);font-size:.8rem;padding-top:3px}
+.principle h4{font-weight:500;font-size:1rem;margin-bottom:4px}
+.principle p{color:var(--muted);font-size:.92rem}
+
+/* work */
+.work-list{display:flex;flex-direction:column;gap:22px}
+.case{
+  position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--line);border-radius:22px;overflow:hidden;
+  background:var(--panel);transition:border-color .35s, transform .35s;
+}
+.case::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(520px circle at var(--mx,50%) var(--my,50%), rgba(232,194,122,.08), transparent 45%);
+}
+.case:hover{border-color:rgba(232,194,122,.35)}
+.case:hover::before{opacity:1}
+.case-l{padding:44px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:32px;position:relative}
+.case-idx{font-family:var(--mono);color:var(--dim);font-size:.78rem;letter-spacing:.08em}
+.case h3{font-family:var(--serif);font-weight:400;font-size:2.6rem;line-height:1.05;margin:16px 0 10px}
+.case .domain{color:var(--gold);font-size:.92rem}
+.case .org{color:var(--dim);font-size:.85rem;margin-top:4px}
+.case-r{padding:44px;position:relative}
+.case-r p{color:var(--muted);font-size:1rem;margin-bottom:22px}
+.hl{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin-bottom:26px}
+.hl li{list-style:none;font-size:.9rem;color:var(--text);display:flex;gap:10px;align-items:flex-start}
+.hl li::before{content:"";width:6px;height:6px;border-radius:50%;margin-top:9px;flex:none;background:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-family:var(--mono);font-size:.72rem;color:#bfbab0;border:1px solid var(--line-2);border-radius:999px;padding:5px 11px;background:rgba(255,255,255,.02)}
+.partners{display:flex;flex-wrap:wrap;gap:8px}
+.partners span{font-size:.8rem;color:var(--text);padding:6px 12px;border-radius:8px;background:rgba(232,194,122,.08);border:1px solid rgba(232,194,122,.18)}
+
+/* experience */
+.timeline{position:relative}
+.job{display:grid;grid-template-columns:220px 1fr;gap:48px;padding:40px 0;border-top:1px solid var(--line);position:relative}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job-when{color:var(--dim)}
+.job-when .yr{font-family:var(--serif);font-size:1.6rem;color:var(--text);letter-spacing:0;text-transform:none;display:block;margin-bottom:6px}
+.job-when .now{display:inline-flex;align-items:center;gap:7px;color:var(--teal);margin-top:6px}
+.job-when .now::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.job h3{font-weight:500;font-size:1.3rem;letter-spacing:-.005em}
+.job .co{color:var(--gold);font-size:.95rem;margin:2px 0 18px}
+.job .co span{color:var(--dim)}
+.job ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.job li{color:var(--muted);font-size:.97rem;padding-left:22px;position:relative}
+.job li::before{content:"→";position:absolute;left:0;color:var(--gold-2);font-size:.85rem;top:1px}
+.job li b{color:var(--text);font-weight:500}
+.job.compact li{font-size:.94rem}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{border:1px solid var(--line);border-radius:var(--r);padding:30px;background:var(--panel);transition:border-color .3s, transform .3s}
+.skill:hover{border-color:rgba(232,194,122,.35);transform:translateY(-4px)}
+.skill .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line-2);color:var(--gold);margin-bottom:22px;background:#141922}
+.skill .ico svg{width:20px;height:20px}
+.skill h4{font-weight:500;font-size:1.05rem;margin-bottom:14px}
+.skill .chips{gap:6px}
+
+.domains{display:flex;flex-wrap:wrap;gap:12px;margin-top:56px;justify-content:center}
+.domains span{font-family:var(--serif);font-size:1.35rem;padding:10px 22px;border-radius:999px;border:1px solid var(--line-2);color:var(--muted);transition:color .25s,border-color .25s}
+.domains span:hover{color:var(--gold);border-color:var(--gold-2)}
+
+/* credentials */
+.creds{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:16px}
+.cred{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:var(--panel)}
+.cred .mono{color:var(--dim)}
+.cred h4{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.15;margin:14px 0 6px}
+.cred p{color:var(--muted);font-size:.9rem}
+.cred.edu{background:linear-gradient(150deg,#1a1710,var(--panel) 70%);border-color:rgba(232,194,122,.25)}
+
+/* contact */
+.contact{text-align:center;padding:150px 0 120px}
+.contact h2{font-size:clamp(2.8rem,7vw,5.6rem);max-width:900px;margin:22px auto 0}
+.contact p{color:var(--muted);max-width:560px;margin:26px auto 0;font-size:1.08rem;font-weight:300}
+.mail{
+  display:inline-flex;align-items:center;gap:14px;margin-top:44px;font-family:var(--sans);font-weight:300;letter-spacing:-.01em;font-size:clamp(1.2rem,2.8vw,2rem);
+  padding-bottom:6px;border-bottom:1px solid var(--gold-2);transition:color .25s, gap .25s
+}
+.mail:hover{color:var(--gold);gap:20px}
+.mail svg{width:26px;height:26px;color:var(--gold)}
+.socials{display:flex;justify-content:center;gap:12px;margin-top:48px}
+.socials a{width:48px;height:48px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--muted);transition:all .25s}
+.socials a:hover{color:#111;background:var(--gold);border-color:var(--gold);transform:translateY(-3px)}
+.socials svg{width:19px;height:19px}
+
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+/* responsive */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr}
+  .diagram{max-width:620px}
+  .sec-head{grid-template-columns:1fr;gap:18px}
+  .about-grid{grid-template-columns:1fr;gap:44px}
+  .case{grid-template-columns:1fr}
+  .case-l{border-right:0;border-bottom:1px solid var(--line)}
+  .skills{grid-template-columns:1fr 1fr}
+  .creds{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media (max-width:760px){
+  .wrap{padding:0 20px}
+  .menu-btn{display:grid;place-items:center}
+  .nav-links{
+    position:fixed;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;padding:14px 20px 24px;gap:2px;
+    background:rgba(7,9,13,.97);border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .35s;
+  }
+  .nav-links.open{transform:none}
+  .nav-links a{padding:13px 14px;border-radius:10px}
+  .nav-links a.cta{margin:8px 0 0;text-align:center}
+  section{padding:96px 0}
+  .job{grid-template-columns:1fr;gap:14px}
+  .skills,.creds{grid-template-columns:1fr}
+  .hl{grid-template-columns:1fr}
+  .case-l,.case-r{padding:30px}
+  .case h3{font-size:2.1rem}
+  .stat{padding:26px 22px}
+  .stat .num{font-size:2.8rem}
+  .scroll-hint{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  body::before,body::after,header.nav,.scroll-hint,.marquee,.diagram,.hero-actions,.socials{display:none!important}
+  body{background:#fff;color:#111}
+  .reveal{opacity:1;transform:none}
+  section,.hero{padding:24px 0;min-height:0}
+  .case,.skill,.cred,.principle,.stat{background:#fff;border-color:#ddd}
+  .job li,.case-r p,.about-text p,.sec-head p{color:#333}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Irshad Ahmed — home"><span class="mark">IA</span>Irshad Ahmed</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact" class="cta">Let's talk</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="status reveal"><span class="dot"></span>Solutions Architect · Riyadh, Saudi Arabia</div>
+      <h1 class="reveal d1">I architect the systems that move <em>claims, payments</em> &amp; cities.</h1>
+      <p class="lead reveal d2">
+        <strong>Enterprise Solution Architect</strong> with 10+ years turning complex regulatory, financial and operational
+        requirements into <span class="rotator" id="rotator">resilient microservices.</span>
+      </p>
+      <div class="hero-actions reveal d3">
+        <a href="#work" class="btn btn-primary">See selected work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#contact" class="btn btn-ghost">Start a conversation</a>
+      </div>
+      <div class="hero-meta mono reveal d3">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Riyadh · KSA</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>Since 2016</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>.NET · Azure · AI</span>
+      </div>
+    </div>
+
+    <div class="diagram reveal d2" aria-label="Illustrative architecture diagram">
+      <div class="diagram-head mono">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <span>system-context.svg</span>
+      </div>
+      <svg viewBox="0 0 460 360" role="img" aria-label="Clients connect through an API gateway to claims, payments and platform services, which integrate with payers, NPHIES, payment providers and Azure AI.">
+        <!-- wires -->
+        <path id="w1" class="wire" d="M230 62 V108"/>
+        <path id="w2" class="wire" d="M230 146 C230 170 90 168 90 196"/>
+        <path id="w3" class="wire" d="M230 146 V196"/>
+        <path id="w4" class="wire" d="M230 146 C230 170 370 168 370 196"/>
+        <path id="w5" class="wire" d="M90 234 V286"/>
+        <path id="w6" class="wire" d="M370 234 V286"/>
+        <path id="w7" class="wire" d="M230 234 V286"/>
+        <path id="w8" class="wire" d="M90 234 C90 262 230 258 230 286"/>
+        <!-- flows -->
+        <path class="flow" d="M230 62 V108"/>
+        <path class="flow d2" d="M230 146 C230 170 90 168 90 196"/>
+        <path class="flow d3" d="M230 146 V196"/>
+        <path class="flow d4" d="M230 146 C230 170 370 168 370 196"/>
+        <path class="flow d5" d="M90 234 V286"/>
+        <path class="flow d2" d="M370 234 V286"/>
+        <path class="flow t d3" d="M230 234 V286"/>
+        <path class="flow t" d="M90 234 C90 262 230 258 230 286"/>
+
+        <g class="node"><rect x="150" y="24" width="160" height="38" rx="9"/><text x="230" y="41" text-anchor="middle">CLIENT APPS</text><text class="sub" x="230" y="54" text-anchor="middle">Angular · Flutter · WPF</text></g>
+        <g class="node core"><rect x="140" y="108" width="180" height="38" rx="9"/><text x="230" y="125" text-anchor="middle">API GATEWAY</text><text class="sub" x="230" y="138" text-anchor="middle">OAuth 2.0 · OIDC · RBAC</text></g>
+
+        <g class="node"><rect x="20" y="196" width="140" height="38" rx="9"/><text x="90" y="213" text-anchor="middle">CLAIMS · RCM</text><text class="sub" x="90" y="226" text-anchor="middle">eligibility · pre-auth</text></g>
+        <g class="node"><rect x="170" y="196" width="120" height="38" rx="9"/><text x="230" y="213" text-anchor="middle">WORKERS</text><text class="sub" x="230" y="226" text-anchor="middle">async · batch · queue</text></g>
+        <g class="node"><rect x="300" y="196" width="140" height="38" rx="9"/><text x="370" y="213" text-anchor="middle">PAYMENTS</text><text class="sub" x="370" y="226" text-anchor="middle">idempotent · secure</text></g>
+
+        <g class="node"><rect x="20" y="286" width="140" height="38" rx="9"/><text x="90" y="303" text-anchor="middle">NPHIES · PAYERS</text><text class="sub" x="90" y="316" text-anchor="middle">Bupa · MedGulf · Tawuniya</text></g>
+        <g class="node ai"><rect x="170" y="286" width="120" height="38" rx="9"/><text x="230" y="303" text-anchor="middle">AZURE AI</text><text class="sub" x="230" y="316" text-anchor="middle">AI Foundry · LLM</text></g>
+        <g class="node"><rect x="300" y="286" width="140" height="38" rx="9"/><text x="370" y="303" text-anchor="middle">PSP NETWORK</text><text class="sub" x="370" y="316" text-anchor="middle">Visa · PayPal · Tabby</text></g>
+      </svg>
+      <div class="diagram-foot mono"><span>// fault-tolerant by design</span><span>status: <b>healthy</b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Healthcare &amp; RCM</span><span>Fintech &amp; Digital Payments</span><span>Construction Software</span><span>E-Commerce &amp; CMS</span><span>Real Estate</span><span>Mobility &amp; Delivery</span><span>SaaS &amp; POS</span><span>Tourism Technology</span>
+    <span>Healthcare &amp; RCM</span><span>Fintech &amp; Digital Payments</span><span>Construction Software</span><span>E-Commerce &amp; CMS</span><span>Real Estate</span><span>Mobility &amp; Delivery</span><span>SaaS &amp; POS</span><span>Tourism Technology</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><div class="num" data-count="10">10<sup>+</sup></div><div class="lbl">Years building enterprise software</div></div>
+      <div class="stat"><div class="num" data-count="8">8</div><div class="lbl">Industry domains delivered</div></div>
+      <div class="stat"><div class="num" data-count="4">4</div><div class="lbl">Flagship platforms architected</div></div>
+      <div class="stat"><div class="num" data-count="8">8</div><div class="lbl">Payer &amp; payment-provider integrations</div></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="mono eyebrow">About</span>
+        <p style="margin-top:20px">I sit where <em>business complexity</em> meets engineering discipline — and leave behind systems that are calm under load.</p>
+        <p>Over a decade I've grown from shipping ASP.NET MVC features to owning end-to-end architecture for mission-critical platforms: Saudi healthcare revenue-cycle and NPHIES ecosystems, high-reliability payment gateways, multi-service mobility platforms and multitenant SaaS.</p>
+        <p>My toolkit is <span style="color:var(--text)">.NET, Microsoft Azure, microservices and API-first integration</span> — increasingly paired with generative AI through Azure AI Foundry. My job is to make the hard parts boring: clear boundaries, predictable releases, honest documentation, and teams that understand <em>why</em> the design is the way it is.</p>
+      </div>
+      <div class="principles">
+        <span class="mono eyebrow reveal">How I work</span>
+        <div class="principle reveal d1"><span class="n">01</span><div><h4>Design for failure first</h4><p>Asynchronous exchange, schema validation, idempotency and retries — integrations that degrade gracefully instead of breaking loudly.</p></div></div>
+        <div class="principle reveal d2"><span class="n">02</span><div><h4>Architecture is a team sport</h4><p>Reviews, POCs, standards and mentoring so good design survives long after the diagram is drawn.</p></div></div>
+        <div class="principle reveal d3"><span class="n">03</span><div><h4>Ship safely, ship often</h4><p>Versioned, zero-downtime CI/CD with automated rollback — releases become routine, not events.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal"><span class="mono eyebrow">Selected work</span><h2>Platforms built to <em>carry weight.</em></h2></div>
+      <p class="reveal d1">Four products, four very different domains — one consistent approach: clean service boundaries, resilient integration and infrastructure that scales with the business.</p>
+    </div>
+
+    <div class="work-list">
+      <article class="case reveal">
+        <div class="case-l">
+          <div>
+            <div class="case-idx">01 / HEALTHCARE</div>
+            <h3>Cyclus RCM</h3>
+            <div class="domain">Healthcare Revenue Cycle Management</div>
+            <div class="org">Cloud Solutions · Riyadh · 2025 — present</div>
+          </div>
+          <div class="partners"><span>NPHIES</span><span>Bupa</span><span>MedGulf</span><span>Tawuniya</span></div>
+        </div>
+        <div class="case-r">
+          <p>End-to-end payer integration architecture for an enterprise RCM platform — the full lifecycle from patient eligibility through pre-authorization, claim submission and resubmission, aligned with Saudi regulatory requirements.</p>
+          <ul class="hl">
+            <li>Asynchronous transaction exchange with major Saudi insurers</li>
+            <li>Schema validation &amp; real-time status tracking</li>
+            <li>High-throughput workers for NPHIES batch submissions</li>
+            <li>Azure AI Foundry–powered workflow automation</li>
+          </ul>
+          <div class="chips"><span class="chip">.NET</span><span class="chip">ASP.NET Core</span><span class="chip">Microservices</span><span class="chip">Azure</span><span class="chip">Background Workers</span><span class="chip">SQL Server</span><span class="chip">Stimulsoft</span><span class="chip">Jenkins CI/CD</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case-l">
+          <div>
+            <div class="case-idx">02 / FINTECH</div>
+            <h3>Etisalat Payment Gateway</h3>
+            <div class="domain">Enterprise Fintech &amp; Digital Payments</div>
+            <div class="org">Systems Limited · 2021 — 2025</div>
+          </div>
+          <div class="partners"><span>Tabby</span><span>Tamara</span><span>Visa</span><span>PayPal</span></div>
+        </div>
+        <div class="case-r">
+          <p>Secure financial APIs and transaction-orchestration workflows for a high-volume payment gateway, connecting enterprise platforms to regional BNPL and global card and wallet providers.</p>
+          <ul class="hl">
+            <li>API-first integration with regional &amp; global PSPs</li>
+            <li>Strict request/response validation</li>
+            <li>Idempotent error handling for money movement</li>
+            <li>High-availability backend processing</li>
+          </ul>
+          <div class="chips"><span class="chip">.NET Core</span><span class="chip">C#</span><span class="chip">Microservices</span><span class="chip">JWT / OAuth 2.0</span><span class="chip">Angular</span><span class="chip">SQL Server</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case-l">
+          <div>
+            <div class="case-idx">03 / MOBILITY</div>
+            <h3>RZQ</h3>
+            <div class="domain">Multi-service Digital Platform</div>
+            <div class="org">Independent product engineering</div>
+          </div>
+          <div class="partners"><span>Ride-hailing</span><span>Delivery</span><span>Stores</span><span>Subscriptions</span></div>
+        </div>
+        <div class="case-r">
+          <p>A microservice-oriented super-app backbone powering ride-hailing, on-demand delivery, merchant stores, payments, subscriptions and operational portals — with a modernized API gateway at its core.</p>
+          <ul class="hl">
+            <li>Azure SQL primary/secondary with read-workload separation</li>
+            <li>Azure Functions background workers</li>
+            <li>Redis-backed operational state &amp; caching</li>
+            <li>Location-based driver discovery &amp; push notifications</li>
+          </ul>
+          <div class="chips"><span class="chip">ASP.NET Core</span><span class="chip">Angular</span><span class="chip">Azure SQL</span><span class="chip">Azure Functions</span><span class="chip">Redis</span><span class="chip">Firebase</span><span class="chip">Google Maps</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case-l">
+          <div>
+            <div class="case-idx">04 / SAAS</div>
+            <h3>Nowrth</h3>
+            <div class="domain">SaaS POS &amp; Tourism Technology</div>
+            <div class="org">Independent product engineering</div>
+          </div>
+          <div class="partners"><span>Restaurants</span><span>Cafés</span><span>Retail</span><span>Tourism</span></div>
+        </div>
+        <div class="case-r">
+          <p>A modular SaaS ecosystem: Nowrth POS for restaurants, cafés and retail, alongside a cross-platform Flutter tourism-discovery app — unified behind one set of backend APIs.</p>
+          <ul class="hl">
+            <li>Order, kitchen, shift &amp; payment workflows</li>
+            <li>Direct hardware printing — ESC/POS, TCP, GDI</li>
+            <li>Destination discovery &amp; merchant profiles</li>
+            <li>Orchestrated with .NET Aspire / AppHost</li>
+          </ul>
+          <div class="chips"><span class="chip">.NET Aspire</span><span class="chip">C#</span><span class="chip">Angular</span><span class="chip">Flutter</span><span class="chip">REST APIs</span><span class="chip">ESC/POS</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal"><span class="mono eyebrow">Experience</span><h2>A decade, <em>layer by layer.</em></h2></div>
+      <p class="reveal d1">From front-end features to full-system ownership — each role added another layer of the stack, and another layer of responsibility.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="job reveal">
+        <div class="job-when mono"><span class="yr">2025 — Now</span>Riyadh, KSA<br><span class="now">Current role</span></div>
+        <div>
+          <h3>Solutions Architect</h3>
+          <div class="co">Cloud Solutions</div>
+          <ul>
+            <li>Architected <b>healthcare microservices</b> and enterprise RCM workflows, translating clinical, financial and Saudi regulatory requirements into scalable solutions and design documentation.</li>
+            <li>Designed and owned <b>Cyclus</b> end-to-end payer integration — eligibility, pre-authorization, claim submission and resubmission.</li>
+            <li>Engineered fault-tolerant integrations with <b>Bupa, MedGulf, Tawuniya</b> and <b>NPHIES</b>, plus high-throughput batch workers and async reporting.</li>
+            <li>Modernized release pipelines with <b>Jenkins CI/CD</b>: versioned, zero-downtime deployments with automated rollback.</li>
+            <li>Brought <b>Azure AI Foundry</b> into core healthcare applications for intelligent workflow automation; led architecture reviews, POCs and engineering standards.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job reveal">
+        <div class="job-when mono"><span class="yr">2021 — 2025</span>Lahore, Pakistan</div>
+        <div>
+          <h3>Senior Consultant, Development</h3>
+          <div class="co">Systems Limited</div>
+          <ul>
+            <li>Led technical consulting, <b>solution design</b>, architecture decisions and code reviews for mission-critical enterprise initiatives.</li>
+            <li>Architected fintech and digital-payment components for <b>Etisalat Payment Gateway (EPG)</b> and high-volume transaction APIs.</li>
+            <li>Designed secure API-first workflows with <b>Tabby, Tamara, Visa</b> and <b>PayPal</b>; engineered scalable .NET Core microservices and Angular applications.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job reveal">
+        <div class="job-when mono"><span class="yr">2019 — 2021</span>Lahore, Pakistan</div>
+        <div>
+          <h3>Senior Software Developer</h3>
+          <div class="co">Contour Software</div>
+          <ul>
+            <li>Delivered enterprise desktop and web applications for the <b>construction software</b> domain with .NET, WPF and Angular.</li>
+            <li>Automated Jenkins build and deployment pipelines for desktop delivery; architected reusable REST APIs.</li>
+            <li>Engineered geospatial integrations with <b>HERE Maps</b> and <b>Bing Maps</b> inside WPF applications.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job compact reveal">
+        <div class="job-when mono"><span class="yr">2017 — 2019</span>Lahore, Pakistan</div>
+        <div>
+          <h3>Software Engineer</h3>
+          <div class="co">Informatics Labs</div>
+          <ul>
+            <li>Built full-stack <b>e-commerce</b> platforms and CMS with Angular and ASP.NET Web API, plus Windows Services and WPF utilities.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job compact reveal">
+        <div class="job-when mono"><span class="yr">2016 — 2017</span>Lahore, Pakistan</div>
+        <div>
+          <h3>Associate Software Engineer</h3>
+          <div class="co">Hotline Associates</div>
+          <ul>
+            <li>Developed <b>real-estate</b> web applications with ASP.NET MVC, Bootstrap and jQuery — end-to-end, from UI to data layer.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="expertise" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal"><span class="mono eyebrow">Expertise</span><h2>The <em>full</em> stack of an architect.</h2></div>
+      <p class="reveal d1">Deep on the Microsoft platform, fluent across cloud, security, data and delivery — enough breadth to design the whole system, enough depth to build it.</p>
+    </div>
+
+    <div class="skills">
+      <div class="skill reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="8.5" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v2h11v-2M12 12v2"/></svg></div>
+        <h4>Architecture &amp; Design</h4>
+        <div class="chips"><span class="chip">Solution Architecture</span><span class="chip">Microservices</span><span class="chip">Distributed Systems</span><span class="chip">DDD</span><span class="chip">CQRS</span><span class="chip">Event-Driven</span><span class="chip">API-First</span><span class="chip">Modernization</span><span class="chip">Governance</span></div>
+      </div>
+      <div class="skill reveal d1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+        <h4>Microsoft &amp; Backend</h4>
+        <div class="chips"><span class="chip">C#</span><span class="chip">.NET / .NET Core</span><span class="chip">.NET Aspire</span><span class="chip">ASP.NET Core</span><span class="chip">Web API</span><span class="chip">EF Core</span><span class="chip">WPF</span><span class="chip">Windows Services</span></div>
+      </div>
+      <div class="skill reveal d2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4.25 4.25 0 0 1-.5 8.5z"/><path d="M12 11.5l.9 1.9 1.9.9-1.9.9-.9 1.9-.9-1.9-1.9-.9 1.9-.9z"/></svg></div>
+        <h4>Cloud &amp; AI</h4>
+        <div class="chips"><span class="chip">Microsoft Azure</span><span class="chip">App Services</span><span class="chip">Functions</span><span class="chip">Azure SQL</span><span class="chip">Storage</span><span class="chip">Azure AI Foundry</span><span class="chip">LLM Integration</span><span class="chip">Google Cloud</span><span class="chip">Firebase</span></div>
+      </div>
+      <div class="skill reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h4>Security &amp; Identity</h4>
+        <div class="chips"><span class="chip">OAuth 2.0</span><span class="chip">OpenID Connect</span><span class="chip">JWT</span><span class="chip">RBAC</span><span class="chip">Secure API Design</span></div>
+      </div>
+      <div class="skill reveal d1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6M5 11.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/></svg></div>
+        <h4>Integration &amp; Data</h4>
+        <div class="chips"><span class="chip">REST</span><span class="chip">SOAP</span><span class="chip">Async Processing</span><span class="chip">Payer Integrations</span><span class="chip">Payment Gateways</span><span class="chip">SQL Server</span><span class="chip">MongoDB</span><span class="chip">Redis</span></div>
+      </div>
+      <div class="skill reveal d2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.7M20 4v4.7h-4.7M20 12a8 8 0 0 1-13.7 5.6L4 15.3M4 20v-4.7h4.7"/></svg></div>
+        <h4>DevOps &amp; Frontend</h4>
+        <div class="chips"><span class="chip">Jenkins</span><span class="chip">CI/CD</span><span class="chip">IIS</span><span class="chip">PowerShell</span><span class="chip">Git</span><span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">Flutter</span><span class="chip">PrimeNG</span></div>
+      </div>
+    </div>
+
+    <div class="domains reveal">
+      <span>Healthcare &amp; RCM</span><span>Fintech</span><span>Construction</span><span>E-Commerce</span><span>Real Estate</span><span>Mobility</span><span>SaaS &amp; POS</span><span>Tourism</span>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section id="credentials" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal"><span class="mono eyebrow">Credentials</span><h2>Grounded in <em>fundamentals.</em></h2></div>
+      <p class="reveal d1">Formal training in information technology, backed by certifications across the Microsoft cloud, .NET and data.</p>
+    </div>
+    <div class="creds">
+      <div class="cred edu reveal"><span class="mono">Education</span><h4>BS, Information Technology</h4><p>University of Sargodha</p></div>
+      <div class="cred reveal d1"><span class="mono">Certification</span><h4>Microsoft Azure Certified Professional</h4><p>Microsoft</p></div>
+      <div class="cred reveal d2"><span class="mono">Certification</span><h4>Certified .NET Developer</h4><p>EVS</p></div>
+      <div class="cred reveal d3"><span class="mono">Certification</span><h4>Certified SQL Developer</h4><p>EVS</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <span class="mono eyebrow reveal">Contact</span>
+    <h2 class="reveal d1">Have a system that needs to <em>scale, integrate</em> or simply <em>work?</em></h2>
+    <p class="reveal d2">Open to architecture leadership roles, consulting engagements and conversations about healthcare, fintech and platform engineering.</p>
+    <a class="mail reveal d3" href="mailto:irshadahmed31@outlook.com">irshadahmed31@outlook.com
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    <div class="socials reveal d3">
+      <a href="https://linkedin.com/in/akhonzadairshad" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.05 3.76-2.05 4.02 0 4.76 2.65 4.76 6.08V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
+      <a href="https://github.com/AkhonzadaIrshad" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+      <a href="https://stackoverflow.com/users/6057787/irshad-ahmed-akhonzada" target="_blank" rel="noopener" aria-label="Stack Overflow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.4 20.4v-5.3h1.8V22H3v-6.9h1.8v5.3zM6.8 14.6l8.6 1.8.36-1.73-8.6-1.8zm1.13-4.1l7.96 3.7.74-1.6-7.96-3.72zm2.2-3.9l6.75 5.6 1.12-1.35-6.74-5.6zM14.5 2.5l-1.43 1.06 5.24 7.05 1.43-1.06zM6.6 18.6h8.8v-1.77H6.6z"/></svg></a>
+      <a href="https://dev.to/akhonzadairshad" target="_blank" rel="noopener" aria-label="DEV Community"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.4 9.6c-.2-.15-.4-.22-.6-.22h-.9v5.25h.9c.2 0 .4-.08.6-.22.2-.15.3-.38.3-.68V10.3c0-.3-.1-.53-.3-.7zM21 3H3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.97 13.75c0 .99-.6 2.48-2.53 2.48H4.33V7.74h2.15c1.9 0 2.5 1.49 2.5 2.48zm4.55-4.5h-2.4v1.75h1.47v1.47h-1.47v1.75h2.4v1.47h-2.8a.92.92 0 0 1-.94-.9V8.67a.92.92 0 0 1 .9-.94h2.84zm4.67 5.74c-.66 1.53-1.83 1.23-2.36 0l-1.92-7.22h1.63l1.48 5.68 1.48-5.68h1.63z"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap mono">
+    <span>© <span id="yr">2026</span> Irshad Ahmed</span>
+    <span>Designed &amp; architected with care · Riyadh</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // nav background on scroll
+  var nav=document.getElementById('nav');
+  function onScroll(){nav.classList.toggle('scrolled',window.scrollY>20)}
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+  // mobile menu
+  var btn=document.getElementById('menuBtn'),links=document.getElementById('navLinks');
+  btn.addEventListener('click',function(){var o=links.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+  links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open');btn.setAttribute('aria-expanded',false)})});
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // reveal on scroll + counters
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(!e.isIntersecting)return;
+      e.target.classList.add('in');
+      e.target.querySelectorAll('[data-count]').forEach(count);
+      io.unobserve(e.target);
+    });
+  },{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+  function count(el){
+    var target=+el.dataset.count,sup=el.querySelector('sup'),supH=sup?sup.outerHTML:'';
+    if(reduce){el.innerHTML=target+supH;return}
+    var t0=null,dur=1400;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),v=Math.round(target*(1-Math.pow(1-p,3)));el.innerHTML=v+supH;if(p<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step);
+  }
+
+  // active nav link
+  var secs=['about','work','experience','expertise','credentials','contact'].map(function(id){return document.getElementById(id)});
+  var navIo=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        links.querySelectorAll('a').forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id&&!a.classList.contains('cta'))});
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){s&&navIo.observe(s)});
+
+  // spotlight on case cards
+  document.querySelectorAll('.case').forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+  });
+
+  // typing rotator
+  var words=['resilient microservices.','secure payment rails.','compliant claim flows.','AI-powered workflows.','zero-downtime releases.'];
+  var el=document.getElementById('rotator');
+  if(reduce){el.textContent=words[0];return}
+  var wi=0,ci=words[0].length,del=true;
+  function tick(){
+    var w=words[wi];
+    if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%words.length}}
+    else{ci++;if(ci>=words[wi].length){del=true;el.textContent=words[wi];return setTimeout(tick,2200)}}
+    el.textContent=words[wi].slice(0,ci)||'​';
+    setTimeout(tick,del?28:55);
+  }
+  setTimeout(tick,2600);
+})();
+</script>
+</body>
+</html>

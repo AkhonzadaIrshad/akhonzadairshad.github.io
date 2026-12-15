@@ -1,20 +1,18 @@
+<h1 align="center">Irshad Ahmed</h1>
+<h3 align="center">Enterprise Solution Architect · .NET · Microsoft Azure · Microservices · Enterprise Integration &amp; AI</h3>
 
-<h1 align="center">Hi 👋, I'm Irshad Ahmed Akhonzada</h1>
-<h3 align="center">A passionate Software Development Consultant from Pakistan</h3>
+<p align="center"><a href="https://akhonzadairshad.github.io/"><b>akhonzadairshad.github.io</b></a> · Riyadh, Saudi Arabia</p>
 
-- 💬 Ask me about **Technology**
+I design and deliver mission-critical platforms across healthcare RCM (NPHIES and Saudi payers), fintech and digital payments, mobility and SaaS. I've been building enterprise software since 2016.
 
-- 📫 How to reach me **irshadahmed31@outlook.com**
+- 🏥 **Cyclus RCM**: payer integration architecture with NPHIES, Bupa, MedGulf and Tawuniya
+- 💳 **Etisalat Payment Gateway**: secure financial APIs with Tabby, Tamara, Visa and PayPal
+- 🚗 **RZQ**: a multi-service platform for ride-hailing, delivery, stores and subscriptions
+- 🧾 **Nowrth**: SaaS POS and cross-platform tourism technology
+- 🤖 Bringing generative AI into enterprise workflows with **Azure AI Foundry**
 
- 
-![Irshad's github stats](https://github-readme-stats.vercel.app/api?username=akhonzadaIrshad&show_icons=true)
+📫 **irshadahmed31@outlook.com** · [LinkedIn](https://linkedin.com/in/akhonzadairshad) · [Stack Overflow](https://stackoverflow.com/users/6057787/irshad-ahmed-akhonzada) · [DEV](https://dev.to/akhonzadairshad)
 
+---
 
-<p align="center">
-<a href="https://codepen.io/akhonzadairshad" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codepen.svg" alt="akhonzadairshad" height="20" width="20" /></a>
-<a href="https://dev.to/akhonzadairshad" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="akhonzadairshad" height="20" width="20" /></a>
-<a href="https://twitter.com/akhonzadairshad" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="akhonzadairshad" height="20" width="20" /></a>
-<a href="https://linkedin.com/in/akhonzadairshad" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="akhonzadairshad" height="20" width="20" /></a>
-<a href="https://stackoverflow.com/users/6057787/irshad-ahmed-akhonzada" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg" alt="irshad-ahmed-akhonzada" height="20" width="20" /></a>
-<a href="https://fb.com/akhonzadairshad" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="akhonzadairshad" height="20" width="20" /></a>
-</p>
+This repository hosts my portfolio site. `index.html` is the page itself, and `docs/index.html` is an identical copy so the site works whichever folder GitHub Pages publishes from.
