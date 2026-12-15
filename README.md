@@ -3,7 +3,7 @@
 
 <p align="center"><a href="https://akhonzadairshad.github.io/"><b>akhonzadairshad.github.io</b></a> · Riyadh, Saudi Arabia</p>
 
-Designing intelligent enterprise systems that scale, integrate and endure. I've been building enterprise software since 2016, moving from hands-on engineering to end-to-end solution architecture across eight industries.
+I design software platforms that stay reliable as a business grows, and I bring AI into them safely. I've been building enterprise software since 2016, moving from hands-on engineering to end-to-end solution architecture across eight industries.
 
 - 🏗️ Solution architecture, microservices and distributed systems
 - 🧠 Generative AI and LLM integration in enterprise applications
