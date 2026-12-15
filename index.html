@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Irshad Ahmed — Enterprise Solution Architect</title>
-<meta name="description" content="Irshad Ahmed — Enterprise Solution Architect with 10+ years designing and delivering scalable .NET, Azure and microservice platforms. Based in Riyadh, Saudi Arabia.">
+<meta name="description" content="Irshad Ahmed — Enterprise Solution Architect with 10+ years designing and delivering scalable .NET, Azure, microservice and AI-powered platforms. Based in Riyadh, Saudi Arabia.">
 <meta name="author" content="Irshad Ahmed">
 <meta name="theme-color" content="#f5f3ee">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Irshad Ahmed — Enterprise Solution Architect">
-<meta property="og:description" content="Designing enterprise systems that scale, integrate and endure. .NET · Microsoft Azure · Microservices · Integration · AI.">
+<meta property="og:description" content="Designing intelligent enterprise systems that scale, integrate and endure. .NET · Microsoft Azure · Microservices · Integration · AI.">
 <meta property="og:url" content="https://akhonzadairshad.github.io/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111214'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='26' fill='%23f5f3ee'%3EIA%3C/text%3E%3C/svg%3E">
@@ -24,7 +24,7 @@
   "jobTitle": "Enterprise Solution Architect",
   "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
   "alumniOf": "University of Sargodha",
-  "knowsAbout": [".NET", "Microsoft Azure", "Microservices", "Solution Architecture", "Enterprise Integration", "Distributed Systems", "Azure AI Foundry"],
+  "knowsAbout": [".NET", "Microsoft Azure", "Microservices", "Solution Architecture", "Enterprise Integration", "Distributed Systems", "Azure AI Foundry", "Generative AI", "LLM Integration", "Intelligent Automation"],
   "url": "https://akhonzadairshad.github.io/",
   "sameAs": ["https://github.com/AkhonzadaIrshad", "https://linkedin.com/in/akhonzadairshad", "https://stackoverflow.com/users/6057787/irshad-ahmed-akhonzada"]
 }
@@ -202,6 +202,29 @@ h2 .soft{color:#9a9ca1}
 .socials a{transition:color .2s}
 .socials a:hover{color:#fff}
 
+/* AI */
+.ai{background:linear-gradient(180deg,transparent,rgba(47,75,245,.045) 30%,rgba(47,75,245,.045) 70%,transparent)}
+.ai-intro{color:var(--ink-2);font-size:1.1rem;max-width:680px;margin-top:22px}
+.flow{display:grid;grid-template-columns:1fr 34px 1fr 34px 1fr 34px 1fr;align-items:stretch;margin-top:44px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:4px}
+.step .k{font-family:var(--head);font-weight:600;font-size:.75rem;color:var(--accent)}
+.step b{font-family:var(--head);font-weight:600;font-size:1rem;letter-spacing:-.01em}
+.step span:last-child{color:var(--muted);font-size:.82rem;line-height:1.4}
+.step.hot{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 18px 40px -18px rgba(47,75,245,.65)}
+.step.hot .k,.step.hot span:last-child{color:rgba(255,255,255,.78)}
+.arrow{position:relative;align-self:center;height:1px;background:var(--line-2);margin:0 4px;overflow:hidden}
+.arrow::after{content:"";position:absolute;top:0;left:-40%;width:40%;height:1px;background:var(--accent);animation:pass 2.2s linear infinite}
+@keyframes pass{to{left:100%}}
+.ai-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.ai-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.ai-card:hover{transform:translateY(-4px);border-color:var(--line-2);box-shadow:0 20px 40px -24px rgba(17,18,20,.25)}
+.ai-card .ic{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:18px}
+.ai-card .ic svg{width:21px;height:21px}
+.ai-card h4{font-family:var(--head);font-weight:600;font-size:1.12rem;letter-spacing:-.015em;margin-bottom:8px}
+.ai-card p{color:var(--muted);font-size:.94rem}
+@media (max-width:1000px){.flow{grid-template-columns:1fr;gap:0}.arrow{width:1px;height:18px;margin:0 0 0 28px}.arrow::after{display:none}}
+@media (max-width:760px){.ai-grid{grid-template-columns:1fr}}
+
 /* reveal */
 .r{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .r.in{opacity:1;transform:none}
@@ -264,6 +287,7 @@ h2 .soft{color:#9a9ca1}
     </button>
     <nav class="links" id="links">
       <a href="#about">About</a>
+      <a href="#ai">AI</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#expertise">Expertise</a>
@@ -282,11 +306,11 @@ h2 .soft{color:#9a9ca1}
       <span class="pill"><span class="dot"></span>Open to new opportunities</span>
       <span class="pill">Riyadh, Saudi Arabia</span>
     </div>
-    <h1 class="r d1">Designing enterprise systems that <span class="soft">scale, integrate and endure.</span></h1>
+    <h1 class="r d1">Designing intelligent enterprise systems that <span class="soft">scale, integrate and endure.</span></h1>
 
     <div class="hero-bottom">
       <div class="r d2">
-        <p>I'm <b>Irshad Ahmed</b>, an <b>Enterprise Solution Architect</b> with over a decade of experience shaping software across industries. I specialize in .NET, Microsoft Azure, microservices and API-first integration — turning complex business requirements into platforms that are secure, maintainable and built to grow.</p>
+        <p>I'm <b>Irshad Ahmed</b>, an <b>Enterprise Solution Architect</b> with over a decade of experience shaping software across industries. I specialize in .NET, Microsoft Azure, microservices, API-first integration and applied AI — turning complex business requirements into platforms that are secure, intelligent and built to grow.</p>
         <div class="actions">
           <a href="#contact" class="btn btn-dark">Let's work together
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -309,8 +333,8 @@ h2 .soft{color:#9a9ca1}
     <span class="label">Core stack</span>
     <div class="strip-track">
       <div class="strip-move">
-        <span>.NET</span><span>ASP.NET Core</span><span>Microsoft Azure</span><span>Azure AI Foundry</span><span>Microservices</span><span>.NET Aspire</span><span>SQL Server</span><span>Redis</span><span>Angular</span><span>Flutter</span><span>Jenkins CI/CD</span><span>OAuth 2.0</span>
-        <span>.NET</span><span>ASP.NET Core</span><span>Microsoft Azure</span><span>Azure AI Foundry</span><span>Microservices</span><span>.NET Aspire</span><span>SQL Server</span><span>Redis</span><span>Angular</span><span>Flutter</span><span>Jenkins CI/CD</span><span>OAuth 2.0</span>
+        <span>.NET</span><span>ASP.NET Core</span><span>Microsoft Azure</span><span>Azure AI Foundry</span><span>Generative AI</span><span>LLM Integration</span><span>Microservices</span><span>.NET Aspire</span><span>SQL Server</span><span>Redis</span><span>Angular</span><span>Flutter</span><span>Jenkins CI/CD</span><span>OAuth 2.0</span>
+        <span>.NET</span><span>ASP.NET Core</span><span>Microsoft Azure</span><span>Azure AI Foundry</span><span>Generative AI</span><span>LLM Integration</span><span>Microservices</span><span>.NET Aspire</span><span>SQL Server</span><span>Redis</span><span>Angular</span><span>Flutter</span><span>Jenkins CI/CD</span><span>OAuth 2.0</span>
       </div>
     </div>
   </div>
@@ -347,10 +371,54 @@ h2 .soft{color:#9a9ca1}
   </div>
 </section>
 
+<!-- AI -->
+<section id="ai" class="ai">
+  <div class="wrap sec">
+    <div class="sec-label r"><span class="num">02</span><span class="label">AI &amp; Automation</span></div>
+    <div>
+      <h2 class="r">Putting AI to work <span class="soft">inside real enterprise systems.</span></h2>
+      <p class="ai-intro r d1">AI is only valuable when it fits the architecture around it. I integrate generative AI and LLM capabilities through Azure AI Foundry directly into core business applications — with the same care for security, reliability and governance as any other production service.</p>
+
+      <div class="flow r d2" aria-label="How AI fits into an enterprise architecture">
+        <div class="step"><span class="k">01</span><b>Business systems</b><span>Data, documents &amp; workflows</span></div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="step"><span class="k">02</span><b>Secure APIs</b><span>OAuth 2.0 · RBAC · validation</span></div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="step hot"><span class="k">03</span><b>Azure AI Foundry</b><span>LLMs &amp; AI services</span></div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="step"><span class="k">04</span><b>Intelligent automation</b><span>Insights &amp; actions in the app</span></div>
+      </div>
+
+      <div class="ai-grid">
+        <div class="ai-card r">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"/><path d="M18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div>
+          <h4>Generative AI integration</h4>
+          <p>Embedding Azure AI Foundry services into core applications, so AI capabilities live where users already work.</p>
+        </div>
+        <div class="ai-card r d1">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
+          <h4>LLM-powered features</h4>
+          <p>Designing LLM integrations behind clean, versioned APIs — easy to evolve, monitor and swap as models improve.</p>
+        </div>
+        <div class="ai-card r">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.7M20 4v4.7h-4.7M20 12a8 8 0 0 1-13.7 5.6L4 15.3M4 20v-4.7h4.7"/></svg></div>
+          <h4>Intelligent workflow automation</h4>
+          <p>Combining AI with background workers and asynchronous processing to automate repetitive, high-volume operations.</p>
+        </div>
+        <div class="ai-card r d1">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h4>Enterprise-grade by default</h4>
+          <p>Identity, access control, validation and fault tolerance applied to AI services, so they are safe for production.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- EXPERIENCE -->
 <section id="experience" style="padding-top:40px">
   <div class="wrap sec">
-    <div class="sec-label r"><span class="num">02</span><span class="label">Experience</span></div>
+    <div class="sec-label r"><span class="num">03</span><span class="label">Experience</span></div>
     <div>
       <h2 class="r">A steady climb, <span class="soft">from code to architecture.</span></h2>
       <div class="jobs r d1">
@@ -428,7 +496,7 @@ h2 .soft{color:#9a9ca1}
 <!-- PROJECTS -->
 <section id="projects" style="padding-top:40px">
   <div class="wrap sec">
-    <div class="sec-label r"><span class="num">03</span><span class="label">Projects</span></div>
+    <div class="sec-label r"><span class="num">04</span><span class="label">Projects</span></div>
     <div>
       <h2 class="r">Selected platforms <span class="soft">I've architected.</span></h2>
       <div class="projects">
@@ -475,13 +543,14 @@ h2 .soft{color:#9a9ca1}
 <!-- EXPERTISE -->
 <section id="expertise" style="padding-top:40px">
   <div class="wrap sec">
-    <div class="sec-label r"><span class="num">04</span><span class="label">Expertise</span></div>
+    <div class="sec-label r"><span class="num">05</span><span class="label">Expertise</span></div>
     <div>
       <h2 class="r">Broad enough to design it, <span class="soft">deep enough to build it.</span></h2>
       <div class="skills r d1">
         <div class="skill-row"><h4>Architecture &amp; Design</h4><div class="items"><span>Solution Architecture</span><span>Microservices</span><span>Distributed Systems</span><span>DDD</span><span>CQRS</span><span>Event-Driven</span><span>API-First</span><span>SOLID</span><span>Modernization</span><span>Governance</span></div></div>
         <div class="skill-row"><h4>Microsoft &amp; Backend</h4><div class="items"><span>C#</span><span>.NET / .NET Core</span><span>.NET Aspire</span><span>ASP.NET Core</span><span>Web API</span><span>MVC</span><span>Entity Framework Core</span><span>WPF</span><span>Windows Services</span></div></div>
-        <div class="skill-row"><h4>Cloud &amp; AI</h4><div class="items"><span>Microsoft Azure</span><span>App Services</span><span>Azure Functions</span><span>Azure SQL</span><span>Azure Storage</span><span>Azure AI Foundry</span><span>LLM Integration</span><span>Google Cloud</span><span>Firebase</span></div></div>
+        <div class="skill-row"><h4>AI &amp; Automation</h4><div class="items"><span>Azure AI Foundry</span><span>Generative AI</span><span>LLM Integration</span><span>AI-Powered Applications</span><span>Intelligent Workflow Automation</span></div></div>
+        <div class="skill-row"><h4>Cloud</h4><div class="items"><span>Microsoft Azure</span><span>App Services</span><span>Azure Functions</span><span>Azure SQL</span><span>Azure Storage</span><span>Google Cloud</span><span>Firebase</span><span>Google Maps</span></div></div>
         <div class="skill-row"><h4>Security &amp; Identity</h4><div class="items"><span>OAuth 2.0</span><span>OpenID Connect</span><span>JWT</span><span>RBAC</span><span>Secure API Design</span></div></div>
         <div class="skill-row"><h4>Integration &amp; Data</h4><div class="items"><span>REST</span><span>SOAP</span><span>Async Processing</span><span>Background Workers</span><span>Third-Party Integrations</span><span>SQL Server</span><span>MongoDB</span><span>Redis</span><span>SQLite</span></div></div>
         <div class="skill-row"><h4>DevOps &amp; Frontend</h4><div class="items"><span>Jenkins</span><span>CI/CD</span><span>IIS</span><span>PowerShell</span><span>Git</span><span>Angular</span><span>TypeScript</span><span>Flutter</span><span>PrimeNG</span></div></div>
@@ -497,7 +566,7 @@ h2 .soft{color:#9a9ca1}
 <!-- CREDENTIALS -->
 <section id="credentials" style="padding-top:40px">
   <div class="wrap sec">
-    <div class="sec-label r"><span class="num">05</span><span class="label">Credentials</span></div>
+    <div class="sec-label r"><span class="num">06</span><span class="label">Credentials</span></div>
     <div>
       <h2 class="r">Education &amp; <span class="soft">certifications.</span></h2>
       <div class="creds">
@@ -521,10 +590,10 @@ h2 .soft{color:#9a9ca1}
 <!-- CONTACT -->
 <footer id="contact" class="contact">
   <div class="wrap">
-    <span class="label">06 — Contact</span>
+    <span class="label">07 — Contact</span>
     <h2 class="r">Let's build something <span class="soft">that lasts.</span></h2>
     <div class="contact-row">
-      <p class="r d1">Open to architecture leadership roles, consulting engagements and conversations about enterprise platforms, cloud and AI.</p>
+      <p class="r d1">Open to architecture leadership roles, consulting engagements and conversations about enterprise platforms, cloud and applied AI.</p>
       <a class="mail r d2" href="mailto:irshadahmed31@outlook.com">irshadahmed31@outlook.com
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
     </div>
@@ -563,7 +632,7 @@ h2 .soft{color:#9a9ca1}
 
   // active nav link
   var navIo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.querySelectorAll('a:not(.cta)').forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
-  ['about','experience','projects','expertise','credentials'].forEach(function(id){var s=document.getElementById(id);s&&navIo.observe(s)});
+  ['about','ai','experience','projects','expertise','credentials'].forEach(function(id){var s=document.getElementById(id);s&&navIo.observe(s)});
 })();
 </script>
 </body>
