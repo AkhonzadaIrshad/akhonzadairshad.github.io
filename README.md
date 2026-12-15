@@ -3,12 +3,11 @@
 
 <p align="center"><a href="https://akhonzadairshad.github.io/"><b>akhonzadairshad.github.io</b></a> · Riyadh, Saudi Arabia</p>
 
-I design and deliver mission-critical platforms across healthcare RCM (NPHIES and Saudi payers), fintech and digital payments, mobility and SaaS. I've been building enterprise software since 2016.
+Designing enterprise systems that scale, integrate and endure. I've been building enterprise software since 2016, moving from hands-on engineering to end-to-end solution architecture across eight industries.
 
-- 🏥 **Cyclus RCM**: payer integration architecture with NPHIES, Bupa, MedGulf and Tawuniya
-- 💳 **Etisalat Payment Gateway**: secure financial APIs with Tabby, Tamara, Visa and PayPal
-- 🚗 **RZQ**: a multi-service platform for ride-hailing, delivery, stores and subscriptions
-- 🧾 **Nowrth**: SaaS POS and cross-platform tourism technology
+- 🏗️ Solution architecture, microservices and distributed systems
+- ☁️ .NET, ASP.NET Core and Microsoft Azure
+- 🔗 API-first enterprise integration and secure identity
 - 🤖 Bringing generative AI into enterprise workflows with **Azure AI Foundry**
 
 📫 **irshadahmed31@outlook.com** · [LinkedIn](https://linkedin.com/in/akhonzadairshad) · [Stack Overflow](https://stackoverflow.com/users/6057787/irshad-ahmed-akhonzada) · [DEV](https://dev.to/akhonzadairshad)
